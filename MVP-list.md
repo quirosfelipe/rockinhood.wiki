@@ -10,7 +10,7 @@
 **3. Implementation of finance API.**
    - As a user, I want to be able to see a stock graph, so that I look up for the price at any given point in time.
 
-**4. Dashboard and Portfolio. **
+**4. Dashboard and Portfolio.**
    - As a user, I want to be able to check my dashboard, so that I can have an overview of my portfolio.
 
 **5. Asset/Stock Detail**
