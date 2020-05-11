@@ -3,6 +3,7 @@
 
 **1. Hosting on Heroku**
    - Visit our clone for a live demo.
+
 **2. User authentication**
    - As a user, I want to be able to register for the site and log in, so that I can interact with the website.
 **3. Implementation of finance API.**
