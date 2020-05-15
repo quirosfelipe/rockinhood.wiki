@@ -4,7 +4,11 @@
 ***
 
 ## Sign-in page
-[![sign-in-page.jpg](https://i.postimg.cc/44VJG2L8/sign-in-page.jpg)](https://postimg.cc/RqCrQdzf)
+[![sign-in-page.jpg](https://i.postimg.cc/Jz20T6zR/sign-in-page.jpg)](https://postimg.cc/TKnT1cbs)
+***
+
+## Sign-up page
+[![sign-up-page.jpg](https://i.postimg.cc/L8CYc4NK/sign-up-page.jpg)](https://postimg.cc/FYSHc4MD)
 
 ***
 
