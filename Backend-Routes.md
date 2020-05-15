@@ -16,7 +16,6 @@
 ***
 
 ## BackEnd to YahooAPI EndPoints 
-​
 * GET/stock/get-detail - Get detail information of each stock (historical)
 * GET/stock/get-histories - Get stock histories to draw charts
 * GET/stock/get-news - Get the latest news related to a symbol, the result may be empty if there is no news in that region
