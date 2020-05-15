@@ -1,1 +1,0 @@
-![](file:///Users/feliperodriguez/Desktop/rockinhood_db_diagram.png)
