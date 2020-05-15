@@ -3,4 +3,5 @@
 * splash-page.pug
 * login.pug
 * signup.pug
-* stocks.pug
+* portfolio.pug
+* company.pug
