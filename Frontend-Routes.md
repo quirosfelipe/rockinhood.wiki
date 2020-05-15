@@ -1,0 +1,11 @@
+​
+## FrontEnd Endpoints 
+​
+* "/" - Splash/Landing Page
+​
+* "/" - (Once logged in) Dashboard - Portfolio Page
+​
+* "/login" - Session Form
+​
+* "/signup" - Account Create Form
+​
