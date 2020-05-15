@@ -8,4 +8,7 @@
 * "/login" - Session Form
 ​
 * "/signup" - Account Create Form
+
+* "/stocks/:stockSymbol" - Company Info Page
+
 ​
