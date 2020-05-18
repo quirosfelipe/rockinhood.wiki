@@ -1,1 +1,1 @@
-[![rockinhood-db-diagram.png](https://i.postimg.cc/5tdhsf1b/rockinhood-db-diagram.png)](https://postimg.cc/XrL1JSpz)
+[![rockinhood-schema.png](https://i.postimg.cc/cLvtSdFK/rockinhood-schema.png)](https://postimg.cc/G41mPnwr)
